@@ -1,9 +1,9 @@
 
-## User数据结构
+## User数据结构g
 
-* 数据示例
+* **数据示例**
 
-    ~~~json
+    ```json
     {
         "id":4,
         "siteId":39,
@@ -15,7 +15,7 @@
         "idCard":"",
         "idCardUrl":"http://localhost:8080/file/vehicle-sample/"
     }
-    ~~~
+    ```
 
 
 
