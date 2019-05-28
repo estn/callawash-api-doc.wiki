@@ -1,7 +1,7 @@
 
-## User数据结构g
+## User数据结构
 
-* **数据示例**
+#### 数据示例
 
     ```json
     {
@@ -19,26 +19,26 @@
 
 
 
-* 数据结构
+#### 数据结构
 
-|   名称       |值类型 | 是否为空 | 描述 |
-| ------    |------| -----   |------       |
-| id        |Long   |   | 用户ID   |
-| siteId |Long | | 关联网点ID |
-| username  |String |   | 用户名 |
-| registerTime     |Date| Y |注册时间 |
-| status     |[Enum\<Status\>](#UserRole)|  |用户状态|
-| userRole |[Enum\<UserRole\>](#UserRole)|  |用户角色 |
-| name |String|  |用户姓名 |
-| idCard |String|  |用户身份证 |
-| idCardUrl |String|  |身份证照片 |
+    |   名称       |值类型 | 是否为空 | 描述 |
+    | ------    |------| -----   |------       |
+    | id        |Long   |   | 用户ID   |
+    | siteId |Long | | 关联网点ID |
+    | username  |String |   | 用户名 |
+    | registerTime     |Date| Y |注册时间 |
+    | status     |[Enum\<Status\>](#UserRole)|  |用户状态|
+    | userRole |[Enum\<UserRole\>](#UserRole)|  |用户角色 |
+    | name |String|  |用户姓名 |
+    | idCard |String|  |用户身份证 |
+    | idCardUrl |String|  |身份证照片 |
 
 
 ##### UserRole
 
-|   名称       |值类型 | 
-| ------    |------|
-| AUDIT_ING       |审核中   |  
-| AUDIT_PASSED       |已审核  |  
+    |   名称       |值类型 | 
+    | ------    |------|
+    | AUDIT_ING       |审核中   |  
+    | AUDIT_PASSED       |已审核  |  
 
 
