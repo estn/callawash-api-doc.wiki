@@ -3,19 +3,19 @@
 
 * 数据示例
 
-~~~json
-{
-    "id":4,
-    "siteId":39,
-    "username":"18010558722",
-    "registerTime":"2018-08-20 22:35:15",
-    "status":"AUDIT_PASSED",
-    "userRole":"ROLE_AUDIT",
-    "name":"",
-    "idCard":"",
-    "idCardUrl":"http://localhost:8080/file/vehicle-sample/"
-}
-~~~
+    ~~~json
+    {
+        "id":4,
+        "siteId":39,
+        "username":"18010558722",
+        "registerTime":"2018-08-20 22:35:15",
+        "status":"AUDIT_PASSED",
+        "userRole":"ROLE_AUDIT",
+        "name":"",
+        "idCard":"",
+        "idCardUrl":"http://localhost:8080/file/vehicle-sample/"
+    }
+    ~~~
 
 
 
